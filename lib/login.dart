@@ -1,6 +1,7 @@
-import 'package:facebook/home_screen.dart';
+
 import 'package:flutter/material.dart';
-import 'package:shared_preferences/shared_preferences.dart';
+import 'package:mult/home_screen.dart';
+import 'package:shared_preferences/shared_preferences.dart' as sp;
 import 'package:google_fonts/google_fonts.dart';
 
 class LoginPage extends StatefulWidget {
@@ -29,7 +30,7 @@ class _LoginPageState extends State<LoginPage> {
 
     if (email.isNotEmpty && password.isNotEmpty) {
       // Shared Preferences ga saqlash
-      SharedPreferences prefs = await SharedPreferences.getInstance();
+      sp.SharedPreferences prefs = await sp.SharedPreferences.getInstance();
       await prefs.setString('user_email', email);
       await prefs.setString('user_password', password);
 

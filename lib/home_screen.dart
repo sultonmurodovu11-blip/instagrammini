@@ -1,7 +1,8 @@
 // home_screen.dart
-import 'package:facebook/profile.dart';
+
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:mult/profile.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
